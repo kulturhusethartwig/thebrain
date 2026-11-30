@@ -78,3 +78,31 @@ I det angränsande rummet, Katedralen, finns en öppen bar!
 Vi vill verkligen att Hartwig ska vara en möjliggörande plats för kulturen, där musiker och andra kulturutövare får utrymme att förverkliga sina egna initiativ. Samtidigt behöver vi hitta former som är ekonomiskt hållbara både för oss och för er som arrangerar.
 
 Om upplägget passar er får ni gärna titta i kalendern på vår hemsida efter ett ledigt datum i Gästabudet och återkomma med förslag på datum och en kort beskrivning av vad ni vill göra.
+
+## Konsert i Gästabudet
+
+Vad roligt att ni är intresserade av att spela på Kulturhuset Hartwig!
+
+Huset är öppna för musiker och konstnärliga initiativ för att ge fler möjlighet att möta en publik. Vi befinner oss fortfarande i en uppstartsfas och finansierar i dagsläget verksamheten helt genom egna intäkter.
+
+Vi erbjuder möjligheten att genomföra konserter i delad regi hos oss, där ni får tillgång till lokalen med befintlig utrustning. Vi har lokalen och förutsättningen är att ni ansvarar för arrangemanget, vilket innebär:
+
+- Planering och förberedelser – ni ansvarar för helheten på konserten.
+- Marknadsföring och publik – ni ansvarar för att bjuda in och nå er publik, vi hjälper till att marknadsföra evenemanget på vår hemsida och i våra sociala medier.
+- Biljettförsäljning – ni ansvarar för försäljning och vi har ett biljettsystem som ni kan använda.
+- Ljus- och ljudteknik –  det finns personal som hjälper er att komma igång med tekniken.
+- Mottagande av publik – ni har ansvarig som tar emot och kontrollerar biljetter vid konserten.
+- Återställning av lokalen efter arrangemanget.
+
+Vi har i dagsläget begränsade resurser och kan tyvärr inte avsätta arbetstid för produktion, administration eller genomförande av enskilda konserter utöver den hjälp som beskrivs ovan.
+
+Priset för en kväll är 60% artist/40% Hartwig på biljettintäkterna. Då ingår:
+
+- scen med belysning för ca 80 personer
+- PA-anläggning för 3–5 musiker, trumset, piano, mikrofoner, medhörning, mixer osv
+- hjälp med att komma igång med ljud och ljus
+- loge för artister
+
+I angränsande rum finns den öppna baren Katedralen.
+
+Vi önskar en framförhållning på minst två månader för att kunna göra ett bra jobb med er. Om upplägget passar er, kolla i kalendern på vår hemsida efter ledigt datum i Gästabudet och återkom med förslag på datum. Eller så mejlar du bara mig, så bollar vi vidare.
