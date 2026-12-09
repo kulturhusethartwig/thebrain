@@ -87,7 +87,7 @@ Huset är öppna för musiker och konstnärliga initiativ för att ge fler möjl
 
 Vi erbjuder möjligheten att genomföra konserter i delad regi hos oss, där ni får tillgång till lokalen med befintlig utrustning. Vi har lokalen och förutsättningen är att ni ansvarar för arrangemanget, vilket innebär:
 
-- Planering och förberedelser – ni ansvarar för helheten på konserten.
+- Planering och förberedelser – ni ansvarar för helheten av konserten.
 - Marknadsföring och publik – ni ansvarar för att bjuda in och nå er publik, vi hjälper till att marknadsföra evenemanget på vår hemsida och i våra sociala medier.
 - Biljettförsäljning – ni ansvarar för försäljning och vi har ett biljettsystem som ni kan använda.
 - Ljus- och ljudteknik –  det finns personal som hjälper er att komma igång med tekniken.
