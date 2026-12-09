@@ -81,28 +81,29 @@ Om upplägget passar er får ni gärna titta i kalendern på vår hemsida efter 
 
 ## Konsert i Gästabudet
 
-Vad roligt att ni är intresserade av att spela på Kulturhuset Hartwig!
+Vad roligt att ni vill spela på Kulturhuset Hartwig!
 
-Huset finns till för att ge fler musiker och andra kulturskapare möjlighet att förverkliga sina konstnärliga initiativ och möta en publik. Vi befinner oss fortfarande i en uppstartsfas och finansierar verksamheten helt genom egna intäkter.
+Hartwig finns till för att ge fler musiker och andra kulturskapare möjlighet att förverkliga sina idéer och möta en publik. Vi är fortfarande i en uppstartsfas med begränsade resurser och finansierar hela verksamheten genom egna intäkter. Därför behöver vi hitta former för arrangemang som fungerar ekonomiskt både för oss och för er som arrangerar.
 
-Vi erbjuder möjligheten att genomföra konserter i delad regi hos oss, där ni får tillgång till lokalen med befintlig utrustning. Vi har lokalen och förutsättningen är att ni ansvarar för arrangemanget, vilket innebär:
+Vi erbjuder möjligheten att arrangera konserter i egen regi hos oss. Ni får hyra lokalen med scen, ljud och ljus, men ansvarar själva för produktion, administration och genomförande av konserten. Det innebär följande:
 
-- Planering och förberedelser – ni ansvarar för helheten av konserten.
-- Marknadsföring och publik – ni ansvarar för att bjuda in och nå er publik, vi hjälper till att marknadsföra evenemanget på vår hemsida och i våra sociala medier.
-- Biljettförsäljning – ni ansvarar för försäljning och vi har ett biljettsystem som ni kan använda.
-- Ljus- och ljudteknik –  det finns personal som hjälper er att komma igång med tekniken.
-- Mottagande av publik – ni har ansvarig som tar emot och kontrollerar biljetter vid konserten.
-- Återställning av lokalen efter arrangemanget.
+- Planering och förberedelser – ni planerar och förbereder själva konserten
+- Marknadsföring och publik – ni ansvarar för att nå ut till er publik
+- Biljettförsäljning – ni har möjlighet att använda vårt biljettsystem
+- Ljud och ljus – ni ansvarar för att köra tekniken under konserten
+- Publikmottagande – ni behöver ha någon som tar emot publiken och kontrollerar biljetterna
+- Återställning – ni ansvarar för att återställa lokalen efter konserten
 
-Vi har i dagsläget begränsade resurser och kan tyvärr inte avsätta arbetstid för produktion, administration eller genomförande av enskilda konserter utöver den hjälp som beskrivs ovan.
+Vi erbjuder det här upplägget från söndag till torsdag. Fredagar och lördagar behöver vi i första hand reservera för arrangemang som ger större intäkter och bidrar till husets långsiktiga finansiering.
 
-Priset för en kväll är 60% artist/40% Hartwig på biljettintäkterna. Då ingår:
+Priset för en kväll i Gästabudet är 6 000 kr inklusive moms. Då ingår:
 
-- scen med belysning för ca 80 personer
-- PA-anläggning för 3–5 musiker, trumset, piano, mikrofoner, medhörning, mixer osv
-- hjälp med att komma igång med ljud och ljus
-- loge för artister
+- Konsertlokal med scen och scenbelysning
+- Komplett PA-anläggning, trumset, mikrofoner, medhörning, mixer med mera
+- Hjälp med att komma igång med ljud och ljus
+- Marknadsföring i Hartwigs kanaler
+- Försäljning av biljetter 
 
-I angränsande rum finns den öppna baren Katedralen.
+Om upplägget passar er, kika i kalendern på hemsidan efter lediga datum i Gästabudet och återkom med förslag på datum.
 
-Vi önskar en framförhållning på minst två månader för att kunna göra ett bra jobb med er. Om upplägget passar er, kolla i kalendern på vår hemsida efter ledigt datum i Gästabudet och återkom med förslag på datum. Eller så mejlar du bara mig, så bollar vi vidare.
+Vi hoppas att vi får möjlighet att välkomna er till Hartwig!
