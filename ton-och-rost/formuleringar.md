@@ -83,7 +83,7 @@ Om upplägget passar er får ni gärna titta i kalendern på vår hemsida efter 
 
 Vad roligt att ni är intresserade av att spela på Kulturhuset Hartwig!
 
-Huset är öppna för musiker och konstnärliga initiativ för att ge fler möjlighet att möta en publik. Vi befinner oss fortfarande i en uppstartsfas och finansierar i dagsläget verksamheten helt genom egna intäkter.
+Huset finns till för att ge fler musiker och andra kulturskapare möjlighet att förverkliga sina konstnärliga initiativ och möta en publik. Vi befinner oss fortfarande i en uppstartsfas och finansierar verksamheten helt genom egna intäkter.
 
 Vi erbjuder möjligheten att genomföra konserter i delad regi hos oss, där ni får tillgång till lokalen med befintlig utrustning. Vi har lokalen och förutsättningen är att ni ansvarar för arrangemanget, vilket innebär:
 
