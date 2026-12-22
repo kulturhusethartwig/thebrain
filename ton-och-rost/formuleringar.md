@@ -111,3 +111,11 @@ Vi hoppas att vi får möjlighet att välkomna er till Hartwig!
 ## Festpaket
 
 Tack för ditt mail och jag tror vi har något som passar, både 9e och 16e fungerar i antingen Stagnelius eller Allrummet. Det är på mellanvåningen där man kan ha med sig egen alkohol och mat. Vi har ett "festpaket" där bord, stolar, dukning, ljud och ljus ingår. Städning ingår inte men den kan ta göra dagen efter fram till kl12. Festen kan pågå till kl01. Ni har tillgång till lokalen från kl13 samma dag. Pris 9500 inkl moms.
+
+## Föreningen ASK
+
+Föreningen ASK
+Sankt Paulsgatan 39C
+118 48 Stockholm
+
+Org nummer: 802522-8084
