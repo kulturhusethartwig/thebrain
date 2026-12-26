@@ -38,6 +38,11 @@ Ingen bemannad garderob. Gott om plats för jackor inne i respektive lokal.
 Nätverk: Hartwig
 Lösenord: delas vid entrén / på plats
 
+## Egen alkohol när man hyr lokal
+
+- **Gästabudet och Katedralen:** egen alkohol får inte tas med. Lokalerna har alkoholtillstånd och dryck köps i husets bar.
+- **Mellanvåningen (Stagnelius med kabinettet, Allrummet, Fröjdska rummet och Norgestugan):** ett slutet sällskap som hyr får ha med egen alkohol. Det är en fördel för många som ordnar fest.
+
 ## Mat
 
 Hartwig serverar dryck men inte mat vid kvällsevent. [Uppdatera om detta ändras]
