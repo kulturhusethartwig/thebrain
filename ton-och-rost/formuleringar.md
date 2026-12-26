@@ -19,7 +19,7 @@ Städning ingår inte i hyran, men ni har möjlighet att städa lokalen fram til
 
 ## katedralsvar
 
-Katedralen är den öppna baren, den har alkoholtillstånd så där kan man inte ta med sig eget. Men egen alkohol och mat funkar på hela mellanvåningen (Fröjdska, Allrummet och Stagnelius med kabinett). Stagnelius är ledig den 12 dec! Där kan man ha egen bar/mat/musik och dans. Runt 40 - 50 funkar där. 
+Katedralen är den öppna baren, den har alkoholtillstånd så där kan man inte ta med sig eget. Men egen alkohol och mat funkar på hela mellanvåningen (Fröjdska, Allrummet och Stagnelius med kabinett). I Stagnelius kan man ha egen bar/mat/musik och dans. Runt 40 - 50 funkar där. 
 
 Lokalen passar för både sittande middag och fest med musik och dans, för cirka 40–50 personer. Ni kan ta med egen mat och dryck och själva ordna musik och underhållning.
 
