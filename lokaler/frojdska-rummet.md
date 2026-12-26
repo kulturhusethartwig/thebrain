@@ -4,7 +4,8 @@
 **Adress:** Sankt Paulsgatan 39, Södermalm  
 **Yta:** 28 kvm  
 **Kapacitet:** Max 20 personer  
-**Typ:** Mötesrum och konferenslokal
+**Typ:** Mötesrum och konferenslokal  
+**Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen.
 
 ---
 
