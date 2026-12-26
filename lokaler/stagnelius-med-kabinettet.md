@@ -4,6 +4,7 @@
 **Adress:** Sankt Paulsgatan 39, Södermalm  
 **Typ:** Salong, möteslokal och flexibel rumssvit  
 **TV:** En TV kan flyttas hit vid behov, 65 eller 85 tum. Den på 85 tum har bild av biokvalitet.  
+**Mat:** Den som hyr får ha med egen mat eller egen catering. Det gäller hela mellanvåningen.  
 **Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen. Vill man i stället ha en bar där gästerna handlar kan Hartwig ordna ett tillfälligt alkoholtillstånd, om vi får veta det minst 14 dagar innan. Då får man inte ha med egen alkohol.  
 **Vid fest:** Stagnelius och kabinettet hyrs ofta ihop, med maten uppdukad i kabinettet. Festpaketet gäller de två rummen ihop.
 **Delrum:** Stagnelius och Stagnelius kabinett  
