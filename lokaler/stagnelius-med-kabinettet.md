@@ -3,11 +3,12 @@
 **Plan:** Mellanvåningen  
 **Adress:** Sankt Paulsgatan 39, Södermalm  
 **Typ:** Salong, möteslokal och flexibel rumssvit  
-**Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen.
+**Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen.  
+**Vid fest:** Stagnelius och kabinettet hyrs ofta ihop, med maten uppdukad i kabinettet.
 **Delrum:** Stagnelius och Stagnelius kabinett  
-**Kabinettets yta:** 15 kvm  
+**Yta:** Stagnelius 63 kvm, kabinettet 30 kvm  
 **Kabinettets kapacitet:** Max cirka 20 personer  
-**Sammanlagd kapacitet:** Upp till 70 personer enligt internt bokningsregister (behöver verifieras)
+**Stagnelius kapacitet:** Max cirka 50 personer sittande, 70–80 vid mingel
 
 ---
 
@@ -71,9 +72,10 @@ Den exakta historiska användningen av respektive rum behöver verifieras mot St
 | Plan | Mellanvåningen |
 | Funktion | Salong, mötesrum, konferenslokal och grupprum |
 | Antal rum | 2 – Stagnelius och Stagnelius kabinett |
-| Kabinettets yta | 15 kvm |
+| Stagnelius yta | 63 kvm |
+| Kabinettets yta | 30 kvm |
 | Kabinettets kapacitet | Max cirka 20 personer |
-| Kombinerad kapacitet | 70 personer enligt internt register, ej verifierat på webbplatsen |
+| Stagnelius kapacitet | Max cirka 50 personer sittande, 70–80 vid mingel |
 | Möblering | Stolar och flera mötesbord som kan kombineras |
 | Bildskärm | Ej specificerad för kabinettet |
 | Videokonferens | Ej specificerad |
@@ -81,6 +83,7 @@ Den exakta historiska användningen av respektive rum behöver verifieras mot St
 | Ljud/AV | Ej specificerat på webbplatsen |
 | Servering | Fika, enklare mat eller catering |
 | Toaletter | En i anslutning till kabinettet samt fyra på samma våningsplan |
+| Dusch | Ja, i anslutning till Stagnelius |
 | Tillgänglighetsanpassad WC | Ja, en på samma våningsplan |
 | Rullstolstillgänglighet | Ramp via entrén från innergården |
 | Bilåtkomst | Innergården kan nås med bil |
@@ -121,20 +124,20 @@ En toalett finns i anslutning till kabinettet och totalt fyra toaletter finns p�
 | Rum-ID i bokningskalender | Stagnelius med kabinettet |
 | Payload price-rooms ID | 4 |
 | Våning (för grupperingsvy) | Mellanvåningen |
-| Max kapacitet | 70 personer (internt värde, behöver verifieras) |
+| Max kapacitet | Cirka 50 personer sittande, 70–80 vid mingel (Stagnelius) |
 | Kabinettets kapacitet | Cirka 20 personer |
 | Bokningsbara dagar | Måndag–söndag |
 | Bokningsbar från | 08:00 |
 | Bokningsbar till | 01:00 följande dag |
 | Max timmar per vecka | 119 |
-| Kabinettets yta | 15 kvm |
-| Total yta | [Kompletteras med Stagnelius yta] |
+| Kabinettets yta | 30 kvm |
+| Stagnelius yta | 63 kvm |
 
 **Kommentar:** Maximal bokningsbar tid är beräknad till 17 timmar per dygn, vilket motsvarar 119 timmar per vecka.
 
 Starttiden 08:00 är ett befintligt internt antagande. Webbplatsen anger endast sluttiden 01:00.
 
-Kapaciteten 70 personer avser det interna bokningsobjektet för hela rumssviten och ska inte förväxlas med kabinettets maximala kapacitet på cirka 20 personer.
+Kapaciteten 50 personer sittande och 70–80 vid mingel avser Stagnelius och ska inte förväxlas med kabinettets maximala kapacitet på cirka 20 personer.
 
 ### Bokningslogik
 
@@ -218,9 +221,11 @@ Vid större arrangemang finns möjlighet att hyra hela mellanvåningen eller fle
 
 ## Angränsande rum och funktioner
 
+Rummen på mellanvåningen ligger i denna ordning: Fröjdska rummet, Allrummet, Norgestugan, Stagnelius kabinett, Stagnelius.
+
 - Stagnelius — större salong i direkt anslutning till kabinettet
-- Norgestugan — mellanvåningen
-- Allrummet — mellanvåningen
+- Norgestugan — direkt anslutning till kabinettet, via några trappsteg och ramp
+- Allrummet — bortom Norgestugan
 - Toalett — i anslutning till kabinettet
 - Övriga toaletter — på samma våningsplan
 - Innergården — nås via entrén från gården
@@ -275,7 +280,7 @@ Beskriv rumssviten med fokus på:
 Undvik:
 
 - Att beskriva kabinettet som en stor lokal
-- Att ange 70 personer som kabinettets egen kapacitet
+- Att ange Stagnelius kapacitet (50 sittande, 70–80 vid mingel) som kabinettets egen
 - Att lova teknisk utrustning som inte är inventerad
 - Att beskriva rummen som en modern konferensanläggning utan historisk kontext
 - Att ange obekräftade historiska uppgifter som fakta
