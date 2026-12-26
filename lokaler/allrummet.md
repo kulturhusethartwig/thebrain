@@ -2,10 +2,11 @@
 
 **Plan:** Mellanvåningen  
 **Adress:** Sankt Paulsgatan 39, Södermalm  
-**Yta:** 40 kvm  
+**Yta:** 37 kvm  
 **Kapacitet:** Max 40 personer  
 **Typ:** Flexibel möteslokal, konferensrum och samlingsrum  
-**Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen.
+**Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen.  
+**Vid fest:** Hyrs ofta tillsammans med Fröjdska rummet, som ligger intill.
 
 ---
 
@@ -26,7 +27,7 @@ Med sin kombination av historisk miljö och modern mötesteknik erbjuder Allrumm
 | Egenskap | Uppgift |
 |---|---|
 | Plan | Mellanvåningen |
-| Yta | 40 kvm |
+| Yta | 37 kvm |
 | Kapacitet | Max 40 personer |
 | Funktion | Flexibel möteslokal, konferensrum, samlingsrum |
 | Möblering | Stolar och flera mötesbord som kan kombineras |
@@ -58,7 +59,7 @@ Med sin kombination av historisk miljö och modern mötesteknik erbjuder Allrumm
 | Bokningsbar från | 08:00 |
 | Bokningsbar till | 01:00 följande dag |
 | Max timmar per vecka | 119 |
-| Yta | 40 kvm |
+| Yta | 37 kvm |
 
 **Kommentar:** Maximal bokningsbar tid är beräknad till 17 timmar per dygn, vilket motsvarar 119 timmar per vecka. Starttiden 08:00 är ett befintligt internt antagande. Webbplatsen anger endast sluttiden 01:00.
 
@@ -112,10 +113,12 @@ Det finns även möjlighet att hyra flera rum tillsammans, hela mellanvåningen 
 
 ## Angränsande rum och funktioner
 
-- Fröjdska rummet — mellanvåningen
-- Norgestugan — mellanvåningen
-- Stagnelius kabinett — mellanvåningen
-- Stagnelius — mellanvåningen
+Rummen på mellanvåningen ligger i denna ordning: Fröjdska rummet, Allrummet, Norgestugan, Stagnelius kabinett, Stagnelius.
+
+- Fröjdska rummet — närmast på ena sidan
+- Norgestugan — närmast på andra sidan, direkt anslutning
+- Stagnelius kabinett — bortom Norgestugan
+- Stagnelius — längst bort, bortom kabinettet
 - Toalett — i anslutning till rummet
 - Övriga toaletter — på samma våningsplan
 - Innergården — tillgänglig via entrén från gården
