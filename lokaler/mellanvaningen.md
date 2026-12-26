@@ -2,6 +2,7 @@
 
 **Plan:** Mellanvåningen  
 **Adress:** Sankt Paulsgatan 39, Södermalm  
+**TV:** Alla rum har tillgång till en TV på 65 eller 85 tum. Den på 85 tum har bild av biokvalitet.  
 **Alkohol:** Ett slutet sällskap som hyr får ha med egen alkohol i alla rum på mellanvåningen.  
 **Bar med försäljning:** Hartwig kan ordna ett tillfälligt alkoholtillstånd om vi får veta det minst 14 dagar innan. Då får man inte ha med egen alkohol.
 
