@@ -2,7 +2,8 @@
 
 **Plan:** Mellanvåningen  
 **Adress:** Sankt Paulsgatan 39, Södermalm  
-**Alkohol:** Ett slutet sällskap som hyr får ha med egen alkohol i alla rum på mellanvåningen.
+**Alkohol:** Ett slutet sällskap som hyr får ha med egen alkohol i alla rum på mellanvåningen.  
+**Bar med försäljning:** Hartwig kan ordna ett tillfälligt alkoholtillstånd om vi får veta det minst 14 dagar innan. Då får man inte ha med egen alkohol.
 
 ---
 
