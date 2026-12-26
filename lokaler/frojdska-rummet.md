@@ -5,7 +5,7 @@
 **Yta:** 28 kvm  
 **Kapacitet:** Max 20 personer  
 **Typ:** Mötesrum och konferenslokal  
-**TV:** 65 tum står här som standard. Den på 85 tum, med bild av biokvalitet, kan flyttas hit från Allrummet.  
+**TV:** 65 tum står här som standard. En på 85 tum med bild av biokvalitet kommer snart till Allrummet och kan då flyttas hit.  
 **Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen. Vill man i stället ha en bar där gästerna handlar kan Hartwig ordna ett tillfälligt alkoholtillstånd, om vi får veta det minst 14 dagar innan. Då får man inte ha med egen alkohol.  
 **Vid fest:** Hyrs ofta tillsammans med Allrummet, som ligger intill. Festpaketet gäller de två rummen ihop.
 
