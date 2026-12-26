@@ -4,7 +4,8 @@
 **Adress:** Sankt Paulsgatan 39, Södermalm  
 **Yta:** 40 kvm  
 **Kapacitet:** Max 40 personer  
-**Typ:** Flexibel möteslokal, konferensrum och samlingsrum
+**Typ:** Flexibel möteslokal, konferensrum och samlingsrum  
+**Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen.
 
 ---
 
