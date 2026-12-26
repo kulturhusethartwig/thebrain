@@ -3,6 +3,7 @@
 **Plan:** Mellanvåningen  
 **Adress:** Sankt Paulsgatan 39, Södermalm  
 **Typ:** Salong, möteslokal och flexibel rumssvit  
+**TV:** Tillgång till TV på 65 eller 85 tum. Den på 85 tum har bild av biokvalitet.  
 **Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen. Vill man i stället ha en bar där gästerna handlar kan Hartwig ordna ett tillfälligt alkoholtillstånd, om vi får veta det minst 14 dagar innan. Då får man inte ha med egen alkohol.  
 **Vid fest:** Stagnelius och kabinettet hyrs ofta ihop, med maten uppdukad i kabinettet. Festpaketet gäller de två rummen ihop.
 **Delrum:** Stagnelius och Stagnelius kabinett  
@@ -77,7 +78,7 @@ Den exakta historiska användningen av respektive rum behöver verifieras mot St
 | Kabinettets kapacitet | Max cirka 20 personer |
 | Stagnelius kapacitet | Max cirka 50 personer sittande, 70–80 vid mingel |
 | Möblering | Stolar och flera mötesbord som kan kombineras |
-| Bildskärm | Ej specificerad för kabinettet |
+| Bildskärm | TV, 65 eller 85 tum |
 | Videokonferens | Ej specificerad |
 | Wi-Fi | Cirka 50 Mbit/s |
 | Ljud/AV | Ej specificerat på webbplatsen |
