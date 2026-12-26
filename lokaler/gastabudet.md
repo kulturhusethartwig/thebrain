@@ -8,7 +8,7 @@
 **Kapacitet:** Max 90 personer  
 **Typ:** Konsertlokal, scenrum, konferenslokal och festlokal
 
-**Alkohol:** Lokalen har alkoholtillstånd. Ingen alkohol får förtäras eller innehas. 
+**Alkohol:** Lokalen har alkoholtillstånd. Egen alkohol får inte tas med; dryck köps i husets bar.
 
 ---
 
