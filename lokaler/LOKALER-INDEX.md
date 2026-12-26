@@ -6,10 +6,10 @@
 |---|---|---|---|---|
 | 0.07 | Gästabudet | Källarvåningen | 90 | 5 |
 | 0.03 + 1.03 | Katedralen (inkl. läktare) | Källarvåningen | 50 | 6 |
-| 2.22 | Fröjdska rummet | Mellanvåningen | 30 | 1 |
-| 2.20 | Allrummet | Mellanvåningen | 70 | 2 |
+| 2.22 | Fröjdska rummet | Mellanvåningen | 20 | 1 |
+| 2.20 | Allrummet | Mellanvåningen | 40 | 2 |
 | 2.21 | Norgestugan | Mellanvåningen | 20 | 3 |
-| 2.12 + 2.11 + 2.10 | Stagnelius med kabinettet | Mellanvåningen | 70 | 4 |
+| 2.12 + 2.11 + 2.10 | Stagnelius med kabinettet | Mellanvåningen | 50 sittande, 70–80 mingel | 4 |
 
 ## Paket (Payload)
 | Payload ID | Namn | Innehåll |
