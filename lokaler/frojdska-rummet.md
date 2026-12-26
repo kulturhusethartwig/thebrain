@@ -5,7 +5,8 @@
 **Yta:** 28 kvm  
 **Kapacitet:** Max 20 personer  
 **Typ:** Mötesrum och konferenslokal  
-**Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen.
+**Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen.  
+**Vid fest:** Hyrs ofta tillsammans med Allrummet, som ligger intill.
 
 ---
 
@@ -109,7 +110,9 @@ Det finns även möjlighet att hyra hela mellanvåningen, källaren eller i viss
 
 ## Angränsande rum och funktioner
 
-- Allrummet — mellanvåningen
+Rummen på mellanvåningen ligger i denna ordning: Fröjdska rummet, Allrummet, Norgestugan, Stagnelius kabinett, Stagnelius.
+
+- Allrummet — närmaste rum
 - Pentry — i direkt anslutning
 - Toalett — i anslutning till rummet
 - Övriga toaletter — på samma våningsplan
