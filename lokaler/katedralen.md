@@ -6,7 +6,8 @@
 **Mått:** 5,7 × 5,9 meter  
 **Takhöjd:** 5,7 meter  
 **Kapacitet:** Max 50 personer  
-**Typ:** Bar, möteslokal och evenemangsrum
+**Typ:** Bar, möteslokal och evenemangsrum  
+**Alkohol:** Lokalen har alkoholtillstånd. Egen alkohol får inte tas med; dryck köps i baren.
 
 ---
 
