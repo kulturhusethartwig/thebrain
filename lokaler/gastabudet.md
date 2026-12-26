@@ -31,13 +31,15 @@ Gästabudet kan användas fristående eller kombineras med Katedralen, där det 
 
 ## Historia
 
-**Före 1782** — Rummet uppfördes i byggnadens äldsta del, i husets undre källarplan. Det ursprungliga utrymmet var uppdelat i två plan med ett mellanbjälklag i höjd med dagens läktare.
+**Före 1782** — Rummet ligger i byggnadens äldsta del, i husets undre källarplan.
 
-**1900-talets första hälft** — Rummet användes som tvätteri och senare som snickeriverkstad. Spåren berättar om hantverk och vardagsliv snarare än representation.
+**1930-talet** — Ritningar visar att utrymmet användes som två källarförråd med en vägg emellan. Det östra förrådet nåddes via en ytterdörr.
 
-**1960-talets renovering** — Mellanbjälklaget revs för att ge rummet sin nuvarande höjd och omvandla det till samlingssal. Kalkstensgolv lades, fönstren i nedre raden sattes in, läktaren byggdes och den murade spisen tillkom. Det är en årsring som respekterar platsen snarare än förnekar den.
+**1960-talets renovering** — Väggen mellan förråden revs och ytterdörren sattes igen. Trappan, scenen och den panelade inredningen tillkom.
 
-**Idag** — Hartwig öppnar Gästabudet som konsert- och evenemangslokal. Rummet har genomgått flera funktionsförändringar — från verkstad till samlingssal och nu kulturhus.
+**Idag** — Hartwig öppnar Gästabudet som konsert- och evenemangslokal.
+
+Källa: Stadsmuseets inventering 2026, rum 0.07.
 
 ---
 
