@@ -8,6 +8,7 @@
 **Kapacitet:** Max 90 personer  
 **Typ:** Konsertlokal, scenrum, konferenslokal och festlokal
 
+**Mat:** Mat och catering måste gå via Hartwig. Egen mat eller egen catering får inte tas med.  
 **Alkohol:** Lokalen har alkoholtillstånd. Egen alkohol får inte tas med; dryck köps i husets bar.
 
 ---
