@@ -3,6 +3,7 @@
 **Plan:** Mellanvåningen  
 **Adress:** Sankt Paulsgatan 39, Södermalm  
 **TV:** Alla rum har tillgång till en TV på 65 eller 85 tum. Som standard står den på 65 tum i Fröjdska rummet och den på 85 tum, med bild av biokvalitet, i Allrummet. De kan flyttas till de andra rummen.  
+**Mat:** Den som hyr får ha med egen mat eller egen catering till alla rum på mellanvåningen.  
 **Alkohol:** Ett slutet sällskap som hyr får ha med egen alkohol i alla rum på mellanvåningen.  
 **Bar med försäljning:** Hartwig kan ordna ett tillfälligt alkoholtillstånd om vi får veta det minst 14 dagar innan. Då får man inte ha med egen alkohol.
 
