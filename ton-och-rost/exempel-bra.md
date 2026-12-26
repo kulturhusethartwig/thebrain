@@ -6,7 +6,7 @@ Verkliga eller konstruerade exempel på text som låter som Hartwig. Används av
 
 **Instagram — konsert i Gästabudet**
 
-"Imorgon kväll spelar Kammarensemblen Söder i ett rum som troligen var bagarstuga på 1700-talet. Det märks fortfarande i akustiken."
+"Imorgon kväll spelar Kammarensemblen Söder i ett rum med kryssvalv från 1700-talet. Det märks i akustiken."
 
 *Varför det funkar: platsen i centrum, konkret historisk detalj, ingen överdrift.*
 
