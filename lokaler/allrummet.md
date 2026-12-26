@@ -6,7 +6,7 @@
 **Kapacitet:** Max 40 personer  
 **Typ:** Flexibel möteslokal, konferensrum och samlingsrum  
 **Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen. Vill man i stället ha en bar där gästerna handlar kan Hartwig ordna ett tillfälligt alkoholtillstånd, om vi får veta det minst 14 dagar innan. Då får man inte ha med egen alkohol.  
-**Vid fest:** Hyrs ofta tillsammans med Fröjdska rummet, som ligger intill.
+**Vid fest:** Hyrs ofta tillsammans med Fröjdska rummet, som ligger intill. Festpaketet gäller de två rummen ihop. Fredag och lördag, kväll eller heldag, ingår Fröjdska rummet i priset för fest i Allrummet.
 
 ---
 
