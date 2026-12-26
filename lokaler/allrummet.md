@@ -5,7 +5,7 @@
 **Yta:** 37 kvm  
 **Kapacitet:** Max 40 personer  
 **Typ:** Flexibel möteslokal, konferensrum och samlingsrum  
-**TV:** 65 tum. En på 85 tum med bild av biokvalitet kommer snart, men är inte på plats än (december 2026).  
+**TV:** 85 tum med bild av biokvalitet står här som standard.  
 **Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen. Vill man i stället ha en bar där gästerna handlar kan Hartwig ordna ett tillfälligt alkoholtillstånd, om vi får veta det minst 14 dagar innan. Då får man inte ha med egen alkohol.  
 **Vid fest:** Hyrs ofta tillsammans med Fröjdska rummet, som ligger intill. Festpaketet gäller de två rummen ihop. Fredag och lördag, kväll eller heldag, ingår Fröjdska rummet i priset för fest i Allrummet.
 
@@ -32,7 +32,7 @@ Med sin kombination av historisk miljö och modern mötesteknik erbjuder Allrumm
 | Kapacitet | Max 40 personer |
 | Funktion | Flexibel möteslokal, konferensrum, samlingsrum |
 | Möblering | Stolar och flera mötesbord som kan kombineras |
-| Bildskärm | TV, 65 tum (85 tum kommer snart) |
+| Bildskärm | TV, 85 tum som standard |
 | Bildanslutningar | HDMI, AirPlay, Miracast, Google Cast |
 | Videokonferens | Kamera för webbmöten |
 | Wi-Fi | Cirka 50 Mbit/s, kapacitet för flera videoströmmar |
