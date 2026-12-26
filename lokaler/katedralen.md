@@ -7,6 +7,7 @@
 **Takhöjd:** 5,7 meter  
 **Kapacitet:** Max 50 personer  
 **Typ:** Bar, möteslokal och evenemangsrum  
+**Mat:** Mat och catering måste gå via Hartwig. Egen mat eller egen catering får inte tas med.  
 **Alkohol:** Lokalen har alkoholtillstånd. Egen alkohol får inte tas med; dryck köps i baren.
 
 ---
