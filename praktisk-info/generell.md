@@ -42,6 +42,7 @@ Lösenord: delas vid entrén / på plats
 
 - **Gästabudet och Katedralen:** egen alkohol får inte tas med. Lokalerna har alkoholtillstånd och dryck köps i husets bar.
 - **Mellanvåningen (Stagnelius med kabinettet, Allrummet, Fröjdska rummet och Norgestugan):** ett slutet sällskap som hyr får ha med egen alkohol. Det är en fördel för många som ordnar fest.
+- **Bar på mellanvåningen:** vill man ha en bar där gästerna handlar kan Hartwig ordna ett tillfälligt alkoholtillstånd. Det måste vi veta minst 14 dagar innan. Då får man inte ha med egen alkohol.
 
 ## Mat
 
