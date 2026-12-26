@@ -38,6 +38,10 @@ Ingen bemannad garderob. Gott om plats för jackor inne i respektive lokal.
 Nätverk: Hartwig
 Lösenord: delas vid entrén / på plats
 
+## Hur långt fram kan man boka lokal?
+
+Bokningarna är alltid öppna. Det finns ingen gräns för hur långt fram man kan boka en lokal, till exempel september 2027 eller senare. Vad som är ledigt en viss dag syns i kalendern på varje lokals sida.
+
 ## Egen alkohol när man hyr lokal
 
 - **Gästabudet och Katedralen:** egen alkohol får inte tas med. Lokalerna har alkoholtillstånd och dryck köps i husets bar.
