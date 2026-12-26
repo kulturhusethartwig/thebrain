@@ -3,6 +3,7 @@
 **Plan:** Mellanvåningen  
 **Adress:** Sankt Paulsgatan 39, Södermalm  
 **Typ:** Salong, möteslokal och flexibel rumssvit  
+**Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen.
 **Delrum:** Stagnelius och Stagnelius kabinett  
 **Kabinettets yta:** 15 kvm  
 **Kabinettets kapacitet:** Max cirka 20 personer  
