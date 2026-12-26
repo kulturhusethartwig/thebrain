@@ -5,6 +5,7 @@
 **Yta:** 30 kvm  
 **Kapacitet:** Max cirka 20 personer  
 **Typ:** Mötesrum, utställningsrum och flexibel arbetslokal  
+**TV:** Tillgång till TV på 65 eller 85 tum. Den på 85 tum har bild av biokvalitet.  
 **Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen. Vill man i stället ha en bar där gästerna handlar kan Hartwig ordna ett tillfälligt alkoholtillstånd, om vi får veta det minst 14 dagar innan. Då får man inte ha med egen alkohol.
 
 ---
@@ -63,7 +64,7 @@ Idag fortsätter rummet att fungera som en plats för möten, samtal och gemensa
 | Kapacitet | Max cirka 20 personer |
 | Funktion | Mötesrum, arbetsrum, utställningsrum och grupprum |
 | Möblering | Stolar och flera mötesbord som kan kombineras |
-| Bildskärm | Ej specificerad |
+| Bildskärm | TV, 65 eller 85 tum |
 | Videokonferens | Ej specificerad |
 | Wi-Fi | Cirka 50 Mbit/s |
 | Ljud/AV | Ej specificerat på webbplatsen |
@@ -98,7 +99,7 @@ Webbplatsen specificerar inte någon fast ljud- eller bildutrustning för Norges
 
 Följande behöver därför inventeras:
 
-- Eventuell bildskärm
+- TV, 65 eller 85 tum
 - Möjlighet till HDMI-anslutning
 - Högtalare
 - Mikrofoner
