@@ -44,6 +44,11 @@ Lösenord: delas vid entrén / på plats
 - **Mellanvåningen (Stagnelius med kabinettet, Allrummet, Fröjdska rummet och Norgestugan):** ett slutet sällskap som hyr får ha med egen alkohol. Det är en fördel för många som ordnar fest.
 - **Bar på mellanvåningen:** vill man ha en bar där gästerna handlar kan Hartwig ordna ett tillfälligt alkoholtillstånd. Det måste vi veta minst 14 dagar innan. Då får man inte ha med egen alkohol.
 
+## Egen mat och catering när man hyr lokal
+
+- **Mellanvåningen (Stagnelius med kabinettet, Allrummet, Fröjdska rummet och Norgestugan):** den som hyr får ha med egen mat eller egen catering.
+- **Källaren (Gästabudet och Katedralen):** mat och catering måste gå via Hartwig. Egen mat eller egen catering får inte tas med.
+
 ## Mat
 
 Hartwig serverar dryck men inte mat vid kvällsevent. [Uppdatera om detta ändras]
