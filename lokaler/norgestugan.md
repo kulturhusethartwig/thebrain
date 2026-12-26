@@ -2,7 +2,7 @@
 
 **Plan:** Mellanvåningen  
 **Adress:** Sankt Paulsgatan 39, Södermalm  
-**Yta:** 20 kvm  
+**Yta:** 30 kvm  
 **Kapacitet:** Max cirka 20 personer  
 **Typ:** Mötesrum, utställningsrum och flexibel arbetslokal  
 **Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen.
@@ -44,7 +44,7 @@ Idag fortsätter rummet att fungera som en plats för möten, samtal och gemensa
 ## Arkitektur och detaljer
 
 - **Plan:** Mellanvåningen.
-- **Yta:** 20 kvm.
+- **Yta:** 30 kvm.
 - **Väggar:** Ljusa väggar som ger rummet en öppen karaktär.
 - **Planlösning:** Flexibel yta för möten, utställningar och gruppaktiviteter.
 - **Möblering:** Stolar och flera mötesbord som kan kombineras.
@@ -59,7 +59,7 @@ Idag fortsätter rummet att fungera som en plats för möten, samtal och gemensa
 | Egenskap | Uppgift |
 |---|---|
 | Plan | Mellanvåningen |
-| Yta | 20 kvm |
+| Yta | 30 kvm |
 | Kapacitet | Max cirka 20 personer |
 | Funktion | Mötesrum, arbetsrum, utställningsrum och grupprum |
 | Möblering | Stolar och flera mötesbord som kan kombineras |
@@ -133,7 +133,7 @@ Den interna rampens mått och lutning bör kontrolleras separat för att säkers
 | Bokningsbar från | 08:00 |
 | Bokningsbar till | 01:00 följande dag |
 | Max timmar per vecka | 119 |
-| Yta | 20 kvm |
+| Yta | 30 kvm |
 
 **Kommentar:** Maximal bokningsbar tid är beräknad till 17 timmar per dygn, vilket motsvarar 119 timmar per vecka.
 
@@ -209,7 +209,7 @@ Det gör det möjligt att skapa sammanhängande arrangemang över flera rum.
 
 Följande bör beaktas:
 
-- Lokalens yta är 20 kvm.
+- Lokalens yta är 30 kvm.
 - Maxkapaciteten på cirka 20 personer förutsätter lämplig möblering.
 - Antalet sittande deltagare vid bord kan vara lägre än maxkapaciteten.
 - Rummet fungerar som förbindelse mellan andra lokaler, vilket kan påverka möjligheten till ostörda möten.
@@ -219,6 +219,8 @@ Följande bör beaktas:
 ---
 
 ## Angränsande rum och funktioner
+
+Rummen på mellanvåningen ligger i denna ordning: Fröjdska rummet, Allrummet, Norgestugan, Stagnelius kabinett, Stagnelius.
 
 - **Stagnelius kabinett** — direkt anslutning via dörr med några trappsteg och ramp
 - **Stagnelius** — nås via kabinettet
