@@ -6,6 +6,7 @@
 **Kapacitet:** Max cirka 20 personer  
 **Typ:** Mötesrum, utställningsrum och flexibel arbetslokal  
 **TV:** En TV kan flyttas hit vid behov, 65 eller 85 tum. Den på 85 tum har bild av biokvalitet.  
+**Mat:** Den som hyr får ha med egen mat eller egen catering. Det gäller hela mellanvåningen.  
 **Alkohol:** Den som hyr rummet för ett slutet sällskap får ha med egen alkohol. Det gäller hela mellanvåningen. Vill man i stället ha en bar där gästerna handlar kan Hartwig ordna ett tillfälligt alkoholtillstånd, om vi får veta det minst 14 dagar innan. Då får man inte ha med egen alkohol.
 
 ---
