@@ -22,6 +22,8 @@ Rummen ligger i fil, i denna ordning:
 - **Fröjdska rummet och Allrummet**, som ligger intill varandra.
 - **Stagnelius och Stagnelius kabinett**, med maten uppdukad i kabinettet.
 
+Det är för de här två rumsparen som festpaketet gäller. Vid fest i Allrummet en fredag eller lördag, kväll eller heldag, ingår Fröjdska rummet i priset.
+
 Det går också att hyra hela mellanvåningen, till exempel för konferenser eller fester med flera programpunkter.
 
 ## Källor
