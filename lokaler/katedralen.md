@@ -56,7 +56,8 @@ Dessa uppgifter bör kontrolleras mot Stadsmuseets byggnadshistoriska inventerin
 - **Rumsform:** Nästan kvadratiskt rum, cirka 5,7 × 5,9 meter.
 - **Väggar:** Historiska murverk som bidrar till rummets karaktär.
 - **Ljus:** Mjukt naturligt ljusinsläpp.
-- **Eldstad:** Centralt placerad öppen spis.
+- **Eldstad:** Öppen spis. Den får inte användas, så det går inte att elda i den.
+- **Läktare:** Rummet har en läktare (rum 1.03).
 - **Akustik:** Mjuk rumsakustik som lämpar sig för samtal och mindre arrangemang.
 - **Möblering:** Mindre matbord för två till fyra personer.
 - **Bar:** Bemannad bar med alkoholtillstånd.
@@ -82,7 +83,8 @@ Dessa uppgifter bör kontrolleras mot Stadsmuseets byggnadshistoriska inventerin
 | Ljud/AV | Ej specificerat på webbplatsen |
 | Akustik | Mjuk rumsakustik |
 | Wi-Fi | Cirka 50 Mbit/s |
-| Öppen spis | Ja |
+| Öppen spis | Ja, men den får inte användas |
+| Läktare | Ja |
 | Toaletter | Två på samma våningsplan |
 | Tillgänglighetsanpassad WC | Ja, en på samma våningsplan |
 | Ytterligare toaletter | Tre en trappa upp, via Gästabudet |
@@ -290,7 +292,7 @@ Undvik:
 - Att kalla lokalen "stor" utan att förklara att det framför allt är takhöjden som skapar rymden
 - Att beskriva lokalen som en traditionell restaurang
 - Att lova teknisk utrustning som inte är inventerad
-- Att beskriva den öppna spisen som eldningsbar utan bekräftelse
+- Att beskriva den öppna spisen som eldningsbar. Den får inte användas
 - Att ange 50 personer som kapacitet för sittande middagar
 - Att använda obekräftade historiska detaljer
 
