@@ -1,6 +1,6 @@
 # Gästabudet
 
-**Rumsnummer:** 0.03  
+**Rumsnummer:** 0.07  
 **Plan:** Undre källare  
 **Adress:** Sankt Paulsgatan 39A, Södermalm  
 **Yta:** 75 kvm  
@@ -15,9 +15,7 @@
 
 ## Karaktär och känsla
 
-Gästabudet är Hartwigs mest historiskt laddade rum. Två ursprungliga kryssvalv bärs upp av tjocka murar från tiden före 1782 — murarna är av natursten, putsen är vit och ojämn på ett sätt som bara tid skapar. Golvet är lagt i oregelbundet förband av polerad kalksten från 1960-talets renovering. Djupa fönstersmygar mot norr och öst avslöjar hur tjocka murarna är.
-
-Rummet har en läktare längs den västra väggen, nåbar via en intern trappa. Mot ena väggen finns en murad öppen spis från 1960-talets renovering — enkel och gedigen. Takvalven sitter ovanför allt detta och ger rummet en akustik och en rymd som moderna lokaler inte kan kopiera.
+Gästabudet är Hartwigs mest historiskt laddade rum. De ursprungliga kryssvalven är murade i tegel och bärs upp av tjocka murar av gråsten från tiden före 1782. Golvet är polerad kalksten i oregelbundet förband från 1960-talets renovering.
 
 Det är ett rum som känns på kroppen.
 
@@ -45,14 +43,14 @@ Källa: Stadsmuseets inventering 2026, rum 0.07.
 
 ## Arkitektur och detaljer
 
-- **Tak:** Två ursprungliga kryssvalv, slätputsade och vitmålade. Rummets mest framträdande arkitektoniska drag.
+- **Tak:** Tre ursprungliga tegelmurade kryssvalv, med gamla smideskrokar.
 - **Golv:** Polerad kalksten i oregelbundet förband, 1960-tal.
-- **Väggar:** Ursprungliga slätputsade murar. Vitmålad bröstning, grått parti vid mitten, vitt upptill.
-- **Fönster:** Två rader. Övre raden har äldre spröjsade tvåluftsfönster med kopplade profilerade bågar. Nedre raden är från 1960-talets renovering med tidstypiska vridbeslag och fönsterbrädor av tegel.
-- **Eldstad:** Murad öppen spis i tegel, putsad och vitmålad, 1960-tal.
-- **Läktare:** Träräcke med breda spjälor, gråmålat, 1960-tal. Nås via intern trappa.
-- **Ingång:** Via stickbågsformad öppning från angränsande passage (rum 0.02).
-- **Rumsform:** Avlång valvsal med två kryssvalv och generös takhöjd.
+- **Väggar:** Ursprungliga gråstensmurar. Den östra väggen är murad i håltegel på 1960-talet.
+- **Fönster:** Tre fönster mot norr i ursprungliga, senare minskade öppningar. Fönstren är från 1960-talet.
+- **Scen:** Mot den västra väggen, 1960-tal.
+- **Trappa:** Svängd trappa upp till övre källarplanet, 1960-tal.
+- **Rumsform:** Avlång valvsal.
+- Rummet har varken läktare eller öppen spis. De finns i Katedralen.
 
 ---
 
@@ -156,7 +154,6 @@ Följande bör beaktas vid planering:
 - Större scenproduktioner med omfattande rigg behöver bedömas individuellt.
 - Lokalens historiska och byggnadsminnesliknande karaktär begränsar möjligheten till permanenta installationer.
 - Den faktiska publikkapaciteten påverkas av möblering, scenutformning och arrangemangets karaktär.
-- Läktaren nås via trappa och är inte tillgänglig för alla besökare.
 - Biosittning för cirka 80 personer är möjligt. 
 
 ---
@@ -265,7 +262,7 @@ Undvik:
 
 ### Exempel på kort marknadstext
 
-Gästabudet är Kulturhuset Hartwigs historiska valvsal, där två kryssvalv från 1700-talet möter dagens musik, scenkonst och samtal. Med plats för upp till 90 personer, scen, ljud- och ljusanläggning och en bar i angränsande Katedralen är det en plats för konserter, konferenser, middagar och möten som får ta plats i historien.
+Gästabudet är Kulturhuset Hartwigs historiska valvsal, där kryssvalv från 1700-talet möter dagens musik, scenkonst och samtal. Med plats för upp till 90 personer, scen, ljud- och ljusanläggning och en bar i angränsande Katedralen är det en plats för konserter, konferenser, middagar och möten som får ta plats i historien.
 
 ---
 
@@ -275,7 +272,6 @@ Gästabudet är Kulturhuset Hartwigs historiska valvsal, där två kryssvalv fr�
 - **0.02** Passage — förbinder Gästabudet med övriga källarrum
 - **0.04** Skrubb med tunnvalv
 - **0.05** WC
-- **1.03** Övre källarplan ovanför (läktarens nivå)
 - **Katedralen** — bar, servering och sociala ytor på samma våningsplan
 
 ---
